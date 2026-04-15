@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="title">💸 Expense Tracker</string>
+    <string name="enter_amount">Enter Amount</string>
+    <string name="category">Category (Food, Travel)</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="view_expenses">View Expenses</string>
+    <string name="delete_id">Enter ID to delete</string>
+    <string name="delete_expense">Delete Expense</string>
+</resources>
